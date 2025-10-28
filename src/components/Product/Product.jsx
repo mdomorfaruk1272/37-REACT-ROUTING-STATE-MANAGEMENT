@@ -4,9 +4,8 @@ import { faShoppingCart } from '@fortawesome/free-solid-svg-icons';
 import { Link } from 'react-router';
 
 const Product = (props) => {
-    // console.log(props.handleAddProduct);
     const { img, name, seller, price, stock, key } = props.product;
-    
+    console.log(props);
     return (
         <div className='product'>
             <div>
@@ -18,10 +17,10 @@ const Product = (props) => {
                 <p><small>By: {seller}</small></p>
                 <p>${price}</p>
                 <p><small>Only {stock} left in stock - Order soon</small></p>
-                <button 
+               { props.showAddToCart === true && <button 
                 className='main-button'
                 onClick={() => props.handleAddProduct(props.product)}
-                ><FontAwesomeIcon icon={faShoppingCart}></FontAwesomeIcon>  add to cart</button>
+                ><FontAwesomeIcon icon={faShoppingCart}></FontAwesomeIcon>  add to cart</button>}
             </div>
         </div>
     );

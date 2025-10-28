@@ -21,6 +21,7 @@ const Shop = () => {
                     products.map(product => <Product 
                     key={product.key} 
                     product={product} 
+                    showAddToCart={true}
                     handleAddProduct={handleAddProduct}
                     ></Product>)
                 }
