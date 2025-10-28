@@ -1,5 +1,8 @@
 import './App.css'
 import Header from './components/Header/Header';
+import Inventory from './components/Inventory/Inventory.jsx';
+import NotFound from './components/NotFound/NotFound.jsx';
+import Review from './components/Review/Review.jsx';
 import Shop from './components/Shop/Shop.jsx';
 import { BrowserRouter as Router, Route, Link, Routes } from 'react-router';
 
@@ -7,7 +10,15 @@ function App() {
   return (
     <div>
       <Header></Header>
-      <Shop></Shop>
+    <Router>
+      <Routes>
+        <Route path='/shop' Component={Shop}></Route>
+        <Route path='/review' Component={Review}></Route>
+        <Route path='/inventory' Component={Inventory}></Route>
+        <Route exact path='/' Component={Shop}></Route>
+        <Route exact path='*' Component={NotFound}></Route>
+      </Routes>
+    </Router>
     </div>
   )
 }
