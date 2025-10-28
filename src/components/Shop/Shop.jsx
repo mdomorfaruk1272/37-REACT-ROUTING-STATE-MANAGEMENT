@@ -3,7 +3,7 @@ import fakeData from "../../fakeData/fakeData";
 import './Shop.css';
 import Product from "../Product/Product";
 import Cart from "../Cart/Cart";
-import {addToCart, getUser} from '../../utilities/fakedb.js';
+import {addToCart} from '../../utilities/fakedb.js';
 
 const Shop = () => {
     const first10 = fakeData.slice(0, 10);
