@@ -13,7 +13,7 @@ const Shop = () => {
         const newCart = [...cart, product];
         setCart(newCart);
     }
-
+    
     return (
         <div className="shop-container">
             <div className="product-container">

@@ -1,10 +1,11 @@
 import './Product.css';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faShoppingCart } from '@fortawesome/free-solid-svg-icons';
+import { Link } from 'react-router';
 
 const Product = (props) => {
     // console.log(props.handleAddProduct);
-    const { img, name, seller, price, stock } = props.product;
+    const { img, name, seller, price, stock, key } = props.product;
     
     return (
         <div className='product'>
@@ -12,7 +13,7 @@ const Product = (props) => {
                 <img src={img} alt="" />
             </div>
             <div>
-                <h4 className='product-name'>{name}</h4>
+                <h4 className='product-name'><Link to={'/product/'+key}>{name}</Link></h4>
                 <br />
                 <p><small>By: {seller}</small></p>
                 <p>${price}</p>
