@@ -1,13 +1,13 @@
 import './App.css'
 import Header from './components/Header/Header';
 import Shop from './components/Shop/Shop.jsx';
+import { BrowserRouter as Router, Route, Link, Routes } from 'react-router';
 
 function App() {
-
   return (
     <div>
-    <Header></Header>
-    <Shop></Shop>
+      <Header></Header>
+      <Shop></Shop>
     </div>
   )
 }
